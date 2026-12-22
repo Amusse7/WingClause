@@ -7,7 +7,7 @@ An AI agent that answers questions about Canadian air passenger rights and cites
 ## Status
 
 - [x] Step 1: rule entries and a tested compensation calculator
-- [ ] Step 2: keyword and vector search
+- [x] Step 2: keyword and vector search, measured on 30 questions
 - [ ] Step 3: agent with tools
 - [ ] Step 4: API and React chat page
 - [ ] Step 5: deploy
@@ -21,6 +21,14 @@ pip install -e ".[dev]"
 pytest
 wingclause --hours 7 --airline large
 ```
+
+## Measure the search
+
+```
+python -m wingclause.evaluate
+```
+
+Compares keyword, vector and hybrid search on 30 questions written in everyday language.
 
 ## Why the calculator is separate from the AI
 

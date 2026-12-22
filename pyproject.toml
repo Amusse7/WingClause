@@ -3,7 +3,7 @@ name = "wingclause"
 version = "0.1.0"
 description = "AI agent that answers Canadian air passenger rights questions with citations"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = ["fastembed>=0.7"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.6"]

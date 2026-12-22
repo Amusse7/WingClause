@@ -1,0 +1,122 @@
+[
+  {
+    "question": "How many people does a carrier need to fly to count as a big one?",
+    "rule": "airline-size"
+  },
+  {
+    "question": "A snowstorm grounded my plane. Am I owed anything?",
+    "rule": "outside-control"
+  },
+  {
+    "question": "They cancelled because a safety check found a mechanical problem. Do I get money?",
+    "rule": "safety"
+  },
+  {
+    "question": "My flight was cancelled because they had no crew. Whose fault is that?",
+    "rule": "within-control"
+  },
+  {
+    "question": "How often should they announce news about our late departure?",
+    "rule": "information"
+  },
+  {
+    "question": "I've been stuck at the gate for three hours and I'm starving",
+    "rule": "meals"
+  },
+  {
+    "question": "Do they have to pay for somewhere to sleep if I'm stranded until morning?",
+    "rule": "hotel"
+  },
+  {
+    "question": "Can they just pick someone to bump without asking who wants to give up a seat?",
+    "rule": "volunteers"
+  },
+  {
+    "question": "I'm already in my seat. Can they kick me off because it's oversold?",
+    "rule": "already-boarded"
+  },
+  {
+    "question": "Who is the last to lose their seat on an overbooked flight?",
+    "rule": "boarding-priority"
+  },
+  {
+    "question": "They bumped me. Do I at least get lunch while I wait?",
+    "rule": "bumped-assistance"
+  },
+  {
+    "question": "Can I make Air Canada put me on a WestJet plane?",
+    "rule": "rebook-large"
+  },
+  {
+    "question": "Does a tiny regional airline have to put me on a competitor?",
+    "rule": "rebook-small"
+  },
+  {
+    "question": "The new flight they offered is useless to me. Can I get my money back?",
+    "rule": "refund-control"
+  },
+  {
+    "question": "There was a storm. How soon do they have to get me on another plane?",
+    "rule": "rebook-outside"
+  },
+  {
+    "question": "Weather cancelled my trip and they can't find me a seat for four days. Can I get my money back?",
+    "rule": "refund-outside"
+  },
+  {
+    "question": "I paid for business class but they put me in economy",
+    "rule": "refund-extras"
+  },
+  {
+    "question": "How long do they have to return the money to my credit card?",
+    "rule": "refund-method"
+  },
+  {
+    "question": "How much cash do I get for landing 7 hours late?",
+    "rule": "delay-compensation"
+  },
+  {
+    "question": "I took my money back instead of flying. Do I still get something for the trouble?",
+    "rule": "refund-compensation"
+  },
+  {
+    "question": "My trip was ten months ago. Is it too late to ask for money?",
+    "rule": "claim-deadline"
+  },
+  {
+    "question": "I sent my claim weeks ago and heard nothing. How long can they take?",
+    "rule": "airline-reply"
+  },
+  {
+    "question": "The flight was oversold and I was turned away. How much do I get?",
+    "rule": "bumped-compensation"
+  },
+  {
+    "question": "When do I actually get paid after being bumped?",
+    "rule": "bumped-payment"
+  },
+  {
+    "question": "They're offering travel credit instead of cash. Do I have to take it?",
+    "rule": "compensation-form"
+  },
+  {
+    "question": "We're sitting on the runway with no air conditioning or water",
+    "rule": "tarmac-care"
+  },
+  {
+    "question": "How long can they keep us on the plane before letting us off?",
+    "rule": "tarmac-exit"
+  },
+  {
+    "question": "Will I be charged extra to sit beside my four year old?",
+    "rule": "children-seating"
+  },
+  {
+    "question": "My suitcase came back with a broken wheel",
+    "rule": "baggage"
+  },
+  {
+    "question": "The airline lost my bag. Do I get the checked bag fee back?",
+    "rule": "baggage"
+  }
+]
