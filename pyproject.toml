@@ -1,0 +1,22 @@
+[project]
+name = "wingclause"
+version = "0.1.0"
+description = "AI agent that answers Canadian air passenger rights questions with citations"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+wingclause = "wingclause.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

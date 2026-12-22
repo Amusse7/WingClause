@@ -1,0 +1,205 @@
+[
+  {
+    "id": "airline-size",
+    "section": "s. 1(2)",
+    "title": "Large and small airlines",
+    "text": "An airline is large if it carried at least 2 million passengers in each of the past two calendar years. Every other airline is small. A small airline flying passengers on behalf of a large one owes them what the large airline would.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "outside-control",
+    "section": "s. 10",
+    "title": "Causes outside the airline's control",
+    "text": "Weather, air traffic control instructions, security threats, medical emergencies, wildlife strikes, labour disruptions and manufacturing defects are outside the airline's control. No compensation, meals or hotel are owed, but the airline must still keep you informed and rebook or refund you.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "safety",
+    "section": "s. 11",
+    "title": "Within control but required for safety",
+    "text": "If a delay or cancellation is within the airline's control but legally required for safety, no compensation is owed. Meals, hotel, rebooking and refund duties still apply.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "within-control",
+    "section": "s. 12",
+    "title": "Causes within the airline's control",
+    "text": "Staffing problems, scheduled maintenance and combining flights because of low demand are within the airline's control. The airline owes information, assistance, rebooking or a refund, and possibly compensation.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "information",
+    "section": "s. 13",
+    "title": "What the airline must tell you",
+    "text": "The airline must tell you the reason for the disruption, what compensation and assistance may apply, and how to complain, including to the Canadian Transportation Agency. During a delay it must give updates every 30 minutes until a new departure time or new travel arrangements are set.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "meals",
+    "section": "s. 14(1)",
+    "title": "Food, drink and communication",
+    "text": "If the disruption is within the airline's control, or was for safety, you were told less than 12 hours before departure, and you have waited 2 hours past the original departure time, the airline must provide reasonable food and drink and a way to communicate, free of charge.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "hotel",
+    "section": "s. 14(2)",
+    "title": "Overnight hotel",
+    "text": "If you must wait overnight for a disruption within the airline's control or required for safety, the airline must offer a free hotel or similar room plus transport to it and back to the airport.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "volunteers",
+    "section": "s. 15(1)",
+    "title": "Asking for volunteers",
+    "text": "Before denying anyone boarding for reasons within its control or for safety, the airline must ask all passengers for volunteers to give up their seat. Any benefit promised to a volunteer must be confirmed in writing before departure.",
+    "url": "https://otc-cta.gc.ca/eng/publication/denied-boarding-a-guide"
+  },
+  {
+    "id": "already-boarded",
+    "section": "s. 15(2)",
+    "title": "Passengers already on board",
+    "text": "An airline cannot remove a passenger who has already boarded in order to deny boarding, unless it is required for safety.",
+    "url": "https://otc-cta.gc.ca/eng/publication/denied-boarding-a-guide"
+  },
+  {
+    "id": "boarding-priority",
+    "section": "s. 15(4)",
+    "title": "Who is bumped last",
+    "text": "When choosing who is denied boarding, the airline must give priority for boarding to unaccompanied minors, then persons with a disability and their support person or animal, then families travelling together, then anyone already denied boarding on the same ticket.",
+    "url": "https://otc-cta.gc.ca/eng/publication/denied-boarding-a-guide"
+  },
+  {
+    "id": "bumped-assistance",
+    "section": "s. 16",
+    "title": "Assistance after denied boarding",
+    "text": "If you are denied boarding for reasons within the airline's control or for safety, it must give you reasonable food and drink, a way to communicate, and a free hotel with transport if you must wait overnight.",
+    "url": "https://otc-cta.gc.ca/eng/publication/denied-boarding-a-guide"
+  },
+  {
+    "id": "rebook-large",
+    "section": "s. 17(1)(a)",
+    "title": "Rebooking by a large airline",
+    "text": "For a disruption within its control or for safety, a large airline must book you on its own or a partner's next flight leaving within 9 hours of your original departure. If it cannot, it must book any airline leaving within 48 hours, and after that a flight from another nearby airport.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "rebook-small",
+    "section": "s. 17(1)(b)",
+    "title": "Rebooking by a small airline",
+    "text": "For a disruption within its control or for safety, a small airline must book you on the next available flight run by itself or a partner. It does not have to use a competitor.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "refund-control",
+    "section": "s. 17(2)",
+    "title": "Refund when the airline was responsible",
+    "text": "If the new travel arrangements do not meet your needs, you can take a refund of the unused part of your ticket. If you are partway through and the trip no longer has a purpose, the airline must refund the whole ticket and fly you back to where you started for free.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "rebook-outside",
+    "section": "s. 18(1)",
+    "title": "Rebooking when outside the airline's control",
+    "text": "For a cancellation or a delay of 3 hours or more outside its control, the airline must book you on its own or a partner's next flight leaving within 48 hours of your original departure.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "refund-outside",
+    "section": "s. 18(1.1)",
+    "title": "Refund when outside the airline's control",
+    "text": "If the airline cannot rebook you within 48 hours after a disruption outside its control, you choose between a refund and new travel arrangements.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "refund-extras",
+    "section": "s. 18.1",
+    "title": "Refund for extras and downgrades",
+    "text": "The airline must refund any extra service you paid for but did not get, or had to pay for twice. If you are moved to a lower class, it must refund the price difference.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "refund-method",
+    "section": "s. 18.2",
+    "title": "How and when refunds are paid",
+    "text": "Refunds are due within 30 days and go back to the original payment method. A voucher is allowed only if you are told in writing its value and your right to a refund, it never expires, and you confirm the choice in writing.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "delay-compensation",
+    "section": "s. 19(1)",
+    "title": "Compensation for delays and cancellations",
+    "text": "If the cause was within the airline's control, not for safety, and you were told 14 days or less before departure, a large airline owes $400 for arriving 3 to under 6 hours late, $700 for 6 to under 9 hours, and $1,000 for 9 hours or more. A small airline owes $125, $250 or $500.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "refund-compensation",
+    "section": "s. 19(2)",
+    "title": "Compensation if you take a refund",
+    "text": "If you choose a refund and compensation applies, a large airline owes a flat $400 and a small airline owes $125, on top of the refund.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "claim-deadline",
+    "section": "s. 19(3)",
+    "title": "Deadline to claim compensation",
+    "text": "You must ask the airline for delay or cancellation compensation before one year has passed since the disruption.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "airline-reply",
+    "section": "s. 19(4)",
+    "title": "Airline's deadline to reply",
+    "text": "The airline has 30 days after getting your request to pay compensation or explain why it believes nothing is owed.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "bumped-compensation",
+    "section": "s. 20(1)",
+    "title": "Compensation for denied boarding",
+    "text": "If you are denied boarding for reasons within the airline's control and not for safety, it owes $900 if you arrive less than 6 hours late, $1,800 for 6 to under 9 hours, and $2,400 for 9 hours or more.",
+    "url": "https://otc-cta.gc.ca/eng/publication/denied-boarding-a-guide"
+  },
+  {
+    "id": "bumped-payment",
+    "section": "s. 20(2)",
+    "title": "When denied boarding compensation is paid",
+    "text": "Denied boarding compensation must be paid as soon as practical, and no later than 48 hours after you were denied boarding.",
+    "url": "https://otc-cta.gc.ca/eng/publication/denied-boarding-a-guide"
+  },
+  {
+    "id": "compensation-form",
+    "section": "s. 21",
+    "title": "Cash or voucher",
+    "text": "Compensation must be offered as money. A voucher is allowed only if you are told the cash amount in writing, the voucher is worth more, it never expires, and you confirm in writing that you prefer it.",
+    "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide"
+  },
+  {
+    "id": "tarmac-care",
+    "section": "s. 8",
+    "title": "Conditions during a tarmac delay",
+    "text": "While you wait on the plane during a tarmac delay, the airline must provide working toilets, ventilation with heating or cooling, food and drink, and a way to communicate outside the plane where feasible.",
+    "url": "https://otc-cta.gc.ca/eng/air-passenger-protection-regulations-highlights"
+  },
+  {
+    "id": "tarmac-exit",
+    "section": "s. 9",
+    "title": "Getting off the plane",
+    "text": "After a 3 hour tarmac delay at a Canadian airport, the plane must return to the gate so passengers can leave. It may stay up to 45 minutes longer if takeoff is likely in that time. Safety, security, customs or air traffic control can prevent a return.",
+    "url": "https://otc-cta.gc.ca/eng/air-passenger-protection-regulations-highlights"
+  },
+  {
+    "id": "children-seating",
+    "section": "s. 22",
+    "title": "Seating children near a parent",
+    "text": "At no extra cost, a child under 5 must sit next to their parent or guardian. A child aged 5 to 11 must be in the same row with no more than one seat between them. A child aged 12 or 13 must be no more than one row away.",
+    "url": "https://otc-cta.gc.ca/eng/air-passenger-protection-regulations-highlights"
+  },
+  {
+    "id": "baggage",
+    "section": "s. 23",
+    "title": "Lost or damaged baggage",
+    "text": "If baggage is lost or damaged, the airline must refund the baggage fees you paid, and its liability on domestic flights follows the international limit. Report damage within 7 days of receiving the bag.",
+    "url": "https://otc-cta.gc.ca/eng/air-passenger-protection-regulations-highlights"
+  }
+]
